@@ -1,41 +1,50 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Wasim%20Akhtar&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Mathematics%20%26amp%3B%20Computing%20%7C%20AI%20%26amp%3B%20Full-Stack%20Developer&descAlignY=58&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Wasim%20Akhtar&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Mathematics%20%26amp%3B%20Computing%20%7C%20Agentic%20AI%20%26amp%3B%20Full-Stack%20Developer&descAlignY=58&descSize=16" width="100%" />
 
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+AI-Driven+Software+and+Web+Solutions;Mathematics+and+Computing+Undergrad+%40+BCE;Oracle+Certified+Agentic+AI+Foundations+Associate;Competitive+Programmer+%7C+1-Star+Coder" alt="Typing SVG" />
+  <a href="https://wasimakhtar.is-a.dev">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Building+Agentic+AI+Workflows+and+Full-Stack+Systems;Mathematics+and+Computing+Undergrad+%40+BCE+(2026-2030);Oracle+Certified+Agentic+AI+Foundations+Associate;Competitive+Programmer+%7C+1-Star+Coder+%7C+Open-Source+Builder" alt="Typing SVG" />
   </a>
 
   <p>
+    <a href="https://wasimakhtar.is-a.dev"><img src="https://img.shields.io/badge/Portfolio-wasimakhtar.is--a.dev-38BDF8?style=for-the-badge&logo=vercel&logoColor=white" /></a>
     <a href="https://linkedin.com/in/wasim-akhtar-361983409"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
     <a href="https://github.com/smallprojectscom"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+    <a href="https://youtube.com/@WasimAkhtar-2008"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
     <a href="https://instagram.com/W.R.N0END"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
     <a href="https://reddit.com/user/Living-Metal-7100"><img src="https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white" /></a>
-    <a href="https://youtube.com/@WasimAkhtar-2008"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
     <a href="mailto:a7061380994@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   </p>
 
-  <img src="https://img.shields.io/badge/Competitive%20Coding-1%20%E2%98%85%20Coder-gold?style=for-the-badge&logo=codeforces&logoColor=white" />
-  <img src="https://img.shields.io/badge/Oracle%20Certified-Agentic%20AI%20Foundations-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
+  <p>
+    <img src="https://img.shields.io/badge/Competitive%20Coding-1%20%E2%98%85%20Coder-gold?style=for-the-badge&logo=codeforces&logoColor=white" />
+    <img src="https://img.shields.io/badge/Oracle%20Certified-Agentic%20AI%20Foundations-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
+    <img src="https://img.shields.io/badge/GATE%20DA-2030%20Aspirant-10B981?style=for-the-badge&logo=googlescholar&logoColor=white" />
+  </p>
 </div>
 
 ---
 
 ### 👨‍💻 About Me
 
-- 🔭 **Currently Building:** [KisanLink](https://github.com/smallprojectscom) — bridging technology and agriculture, alongside **Data Purify AI** for automated dataset refinement.
-- 🎓 **Education:** B.Tech in **Mathematics & Computing Engineering** at Bhagalpur College of Engineering.
-- 🌱 **Deepening Expertise In:** Data Structures & Algorithms (`C/C++`), Agentic AI Workflows, and Scalable Backend Systems (`Python`, `FastAPI`).
-- 🤝 **Open to Collaborate On:** AI/ML Engineering, Full-Stack Web Apps, and Open-Source Tools.
-- ⚡ **Core Philosophy:** Combining mathematical rigor with clean software engineering to turn complex ideas into real-world impact.
+- 🌐 **Portfolio & Live Lab:** Explore my full-stack architecture and integrated AI assistant (**WasimAI**) at [wasimakhtar.is-a.dev](https://wasimakhtar.is-a.dev).
+- 🔭 **Currently Building:** **KisanLink** (with Team NeuroMatrix) to modernize agricultural workflows, alongside **Data Purify AI** and **RAG pipelines** with LangChain.
+- 🎓 **Education:** B.Tech in **Mathematics & Computing Engineering** at Bhagalpur College of Engineering (BEU Patna, 2026–2030).
+- 🏆 **Credentials & Campus Roles:** **Oracle Certified Agentic AI Foundations Associate** (100% score), Google Cloud Skill Badge earner, NDLI Club Member, and **Technoriti '27** Creative & Web Designer.
+- 🌱 **Deepening Expertise In:** Data Structures & Algorithms (`C/C++`), Agentic AI & RAG Workflows (`LangChain`, `Gemini API`), and Scalable Backend Systems (`Python`, `FastAPI`, `PostgreSQL`).
+- ⚡ **Core Philosophy:** Combining mathematical rigor with clean, accessible software engineering to turn ideas into real-world impact.
 
 ---
 
-### 🚀 Featured Projects
+### 🚀 Featured Engineering Builds
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| **🌾 KisanLink** | Full-stack web platform engineered to connect and empower agricultural workflows. | `Python` `Flask/React` `Render` |
-| **🧹 Data Purify AI** | Automated data cleaning & noise-elimination pipeline built for rapid AI/ML workflows. | `Python` `Pandas` `NumPy` `AI` |
+| **🌌 Wasim Portfolio & WasimAI** | Personal portfolio hosted on `wasimakhtar.is-a.dev` with an admin dashboard, email OTP auth, coding profile sync, and an integrated AI chatbot. | `Python` `Neon PostgreSQL` `Render` `Gemini API` |
+| **🌾 KisanLink** | Full-stack web platform built with Team NeuroMatrix to streamline and connect agricultural workflows. | `Python` `Flask` `React` `Render` |
+| **🧹 Data Purify AI** | Automated data cleaning and noise-elimination pipeline engineered for rapid AI/ML dataset preparation. | `Python` `Pandas` `NumPy` |
+| **✍️ Invisible Virtual Pen** | Real-time computer vision air-drawing tool driven by hand-landmark tracking. | `Python` `OpenCV` `MediaPipe` `NumPy` |
+| **🤖 LangChain Math Agent & RAG** | Interactive CLI math calculator agent (`gemini-3.5-flash`) and PDF Retrieval-Augmented Generation workflows. | `Python` `LangChain` `PyPDFLoader` |
+| **💬 College WhatsApp Hub** | Local automation hub for organizing and managing college group workflows. | `Node.js` `Puppeteer` `JavaScript` |
 
 ---
 
@@ -51,18 +60,25 @@
 ![Bash](https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnu-bash&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
 
-#### **AI, Data Science & Backend**
+#### **AI, Data Science, CV & Backend**
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Anaconda](https://img.shields.io/badge/Anaconda-44A833?style=flat-square&logo=anaconda&logoColor=white)
 
 #### **Databases, Cloud & DevOps**
+![PostgreSQL](https://img.shields.io/badge/Neon%20PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
