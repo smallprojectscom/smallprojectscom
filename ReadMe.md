@@ -29,7 +29,7 @@
 - 🌐 **Portfolio & Live Lab:** Explore my full-stack architecture and integrated AI assistant (**WasimAI**) at [wasimakhtar.is-a.dev](https://wasimakhtar.is-a.dev).
 - 🔭 **Currently Building:** **KisanLink** (with Team NeuroMatrix) to modernize agricultural workflows, alongside **Data Purify AI** and **RAG pipelines** with LangChain.
 - 🎓 **Education:** B.Tech in **Mathematics & Computing Engineering** at Bhagalpur College of Engineering (BEU Patna, 2026–2030).
-- 🏆 **Credentials & Campus Roles:** **Oracle Certified Agentic AI Foundations Associate** (100% score), Google Cloud Skill Badge earner, NDLI Club Member, and **Technoriti '27** Creative & Web Designer.
+- 🏆 **Credentials:** **Oracle Certified Agentic AI Foundations Associate** (100% score).
 - 🌱 **Deepening Expertise In:** Data Structures & Algorithms (`C/C++`), Agentic AI & RAG Workflows (`LangChain`, `Gemini API`), and Scalable Backend Systems (`Python`, `FastAPI`, `PostgreSQL`).
 - ⚡ **Core Philosophy:** Combining mathematical rigor with clean, accessible software engineering to turn ideas into real-world impact.
 
